@@ -24448,6 +24448,7 @@ mod tests {
 
         fn test_config(storage_path: &str) -> Config {
             Config {
+                download_decision: Default::default(),
                 scan_worker_enabled: true,
                 scan_queue_enabled: false,
                 scan_worker_concurrency: None,
